@@ -1,0 +1,12 @@
+# generated database (recreated by running main.py)
+database.db
+
+# virtual environment
+.venv/
+
+# python cache
+__pycache__/
+*.pyc
+
+# pycharm settings
+.idea/
